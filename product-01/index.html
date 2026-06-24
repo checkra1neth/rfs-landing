@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Gateway — один MCP-конфиг для агентов</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+
+  <nav class="border-b border-slate-800 px-6 py-4">
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+      <a href="../index.html" class="text-slate-400 hover:text-cyan-400 text-sm transition">← Все идеи</a>
+      <span class="text-xs text-slate-500">HQ × YC RFS · Гипотеза</span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="px-6 py-20">
+    <div class="max-w-5xl mx-auto text-center">
+      <div class="inline-block px-3 py-1 rounded-full bg-cyan-950 border border-cyan-800 text-cyan-400 text-xs mb-6">Software for Agents</div>
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Agent Gateway</h1>
+      <p class="text-xl text-slate-400 max-w-2xl mx-auto mb-8">Один MCP-конфиг для social, web3 и security — вместо четырёх отдельных репозиториев.</p>
+      <a href="#mvp" class="inline-block bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">Смотреть MVP</a>
+
+      <div class="mt-16 flex flex-wrap justify-center gap-4 text-sm">
+        <div class="bg-slate-900 border border-slate-700 rounded-lg px-4 py-3">xbird</div>
+        <div class="text-slate-600 self-center">+</div>
+        <div class="bg-slate-900 border border-slate-700 rounded-lg px-4 py-3">lido-mcp</div>
+        <div class="text-slate-600 self-center">+</div>
+        <div class="bg-slate-900 border border-slate-700 rounded-lg px-4 py-3">checkra1n-audit</div>
+        <div class="text-slate-600 self-center">+</div>
+        <div class="bg-slate-900 border border-slate-500 rounded-lg px-4 py-3 text-slate-500">tbird (DEV)</div>
+        <div class="text-slate-600 self-center">→</div>
+        <div class="bg-cyan-950 border border-cyan-700 rounded-lg px-4 py-3 text-cyan-400 font-semibold">1 config</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audience -->
+  <section id="audience" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Для кого</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-cyan-400 mb-2">Agent builders</h3>
+          <p class="text-slate-400 text-sm mb-3">Разработчики в Cursor и Claude Code, собирающие agent workflows на MCP.</p>
+          <p class="text-slate-500 text-xs">Боль: каждый MCP — отдельная настройка, разные env vars.</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-cyan-400 mb-2">Indie hackers</h3>
+          <p class="text-slate-400 text-sm mb-3">Билдеры, которым нужен social + chain + audit в одной сессии агента.</p>
+          <p class="text-slate-500 text-xs">Боль: контекст агента тратится на discovery, не на задачу.</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-cyan-400 mb-2">Web3 builders</h3>
+          <p class="text-slate-400 text-sm mb-3">Те, кто research'ит токены на X, аудирует контракты, проверяет staking.</p>
+          <p class="text-slate-500 text-xs">Контекст: agent-native stack, не dashboard для людей.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section id="problem" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Проблема</h2>
+      <p class="text-slate-400 mb-6">Агенту для реальной задачи нужны Twitter/X, staking, аудит контракта. Сейчас это 4+ отдельных MCP.</p>
+      <ul class="space-y-3 text-slate-300">
+        <li class="flex gap-3"><span class="text-red-400">✕</span> Разные env vars и auth для каждого MCP</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> Нет единого каталога tools — агент не может self-discover</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> llms.txt отсутствует или неполный — human steps для onboarding</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> 30+ минут на настройку вместо 30 минут на задачу</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Why now -->
+  <section id="why-now" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Почему сейчас</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="border-l-2 border-cyan-500 pl-4">
+          <h3 class="font-semibold mb-1">YC Summer 2026 RFS</h3>
+          <p class="text-slate-400 text-sm">«Agents are the next trillion users» — software for humans (forms, dashboards) не подходит агентам.</p>
+        </div>
+        <div class="border-l-2 border-cyan-500 pl-4">
+          <h3 class="font-semibold mb-1">xbird LIVE + x402</h3>
+          <p class="text-slate-400 text-sm">Доказанная agent-to-agent монетизация. HQ уже имеет 4 MCP — не хватает unified layer.</p>
+        </div>
+        <div class="border-l-2 border-cyan-500 pl-4">
+          <h3 class="font-semibold mb-1">MCP как стандарт</h3>
+          <p class="text-slate-400 text-sm">Cursor и Claude Code приняли MCP — спрос на agent-native tooling растёт.</p>
+        </div>
+        <div class="border-l-2 border-cyan-500 pl-4">
+          <h3 class="font-semibold mb-1">60+ tools уже есть</h3>
+          <p class="text-slate-400 text-sm">xbird (35) + lido-mcp (11) + audit + tbird (17+) — packaging, не новый код.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- YC RFS -->
+  <section id="yc-rfs" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-4">Связь с YC RFS</h2>
+      <p class="text-slate-500 text-sm mb-4">Software for Agents — Aaron Epstein</p>
+      <blockquote class="border-l-4 border-cyan-500 pl-4 text-slate-300 italic mb-4">
+        «Agents are the next trillion users. Software built for humans is slow and brittle for agents. Startups should ship machine-readable interfaces — APIs, MCPs, CLIs — with docs agents can discover and use without humans.»
+      </blockquote>
+      <p class="text-slate-400">Agent Gateway — прямой ответ: один discoverable entry point вместо разрозненных repos. Make Something Agents Want.</p>
+    </div>
+  </section>
+
+  <!-- HQ -->
+  <section id="hq" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Связь с HQ</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <a href="https://xbird.dev" class="block bg-slate-900 border border-slate-700 rounded-lg p-4 hover:border-cyan-700 transition">
+          <span class="text-cyan-400 font-semibold">xbird</span>
+          <span class="text-xs text-green-400 ml-2">LIVE</span>
+          <p class="text-slate-400 text-sm mt-1">35 tools, x402 on Base</p>
+        </a>
+        <div class="block bg-slate-900 border border-slate-700 rounded-lg p-4">
+          <span class="text-cyan-400 font-semibold">lido-mcp</span>
+          <span class="text-xs text-slate-500 ml-2">ACTIVE</span>
+          <p class="text-slate-400 text-sm mt-1">11 Lido staking tools</p>
+        </div>
+        <div class="block bg-slate-900 border border-slate-700 rounded-lg p-4">
+          <span class="text-cyan-400 font-semibold">checkra1n-audit</span>
+          <span class="text-xs text-slate-500 ml-2">ACTIVE</span>
+          <p class="text-slate-400 text-sm mt-1">Slither + Aderyn + LLM</p>
+        </div>
+        <div class="block bg-slate-900 border border-slate-600 rounded-lg p-4 opacity-70">
+          <span class="text-slate-400 font-semibold">tbird</span>
+          <span class="text-xs text-amber-500 ml-2">DEV</span>
+          <p class="text-slate-500 text-sm mt-1">Threads MCP, 17+ tools</p>
+        </div>
+      </div>
+      <p class="text-slate-500 text-sm mt-4">checkra1n · <a href="https://www.checkra1n.dev" class="text-cyan-400 hover:underline">checkra1n.dev</a> · agent-first infrastructure</p>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how-it-works" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Как работает</h2>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-cyan-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">1</div>
+          <h3 class="font-semibold mb-2">Copy config</h3>
+          <p class="text-slate-400 text-sm">Один mcp.json snippet для всех MCP</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-cyan-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">2</div>
+          <h3 class="font-semibold mb-2">Set env vars</h3>
+          <p class="text-slate-400 text-sm">Единый reference, без поиска по README</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-cyan-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">3</div>
+          <h3 class="font-semibold mb-2">Agent discovers</h3>
+          <p class="text-slate-400 text-sm">llms.txt → 60+ tools без human steps</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-cyan-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">4</div>
+          <h3 class="font-semibold mb-2">Run task</h3>
+          <p class="text-slate-400 text-sm">Research → audit → stake в одной сессии</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Возможности</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-cyan-400 mb-2">Unified mcp.json</h3>
+          <p class="text-slate-400 text-sm">Copy-paste конфиг для Cursor/Claude Code</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-cyan-400 mb-2">Tool catalog</h3>
+          <p class="text-slate-400 text-sm">60+ tools по категориям: social, web3, security</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-cyan-400 mb-2">llms.txt aggregator</h3>
+          <p class="text-slate-400 text-sm">Machine-readable discovery для агентов</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-cyan-400 mb-2">x402 billing model</h3>
+          <p class="text-slate-400 text-sm">Pay-per-call, без подписок</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-cyan-400 mb-2">Env vars reference</h3>
+          <p class="text-slate-400 text-sm">Одна страница вместо 4 README</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Example -->
+  <section id="example" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Пример результата</h2>
+      <p class="text-slate-400 mb-4">Задача агента: «Research token X on Twitter, audit contract 0x..., check if I have ETH to stake»</p>
+      <pre class="bg-slate-900 border border-slate-700 rounded-lg p-4 text-sm text-slate-300 overflow-x-auto"><code># Agent Gateway — one session, three MCPs
+
+> xbird: search "token X" → 12 tweets, sentiment mixed
+> checkra1n-audit: 0xabc... → 2 medium, 1 low severity
+> lido-mcp: balance 1.2 ETH, can stake 1.0 ETH
+
+Done in 4 min. No manual API keys. No dashboard clicks.</code></pre>
+    </div>
+  </section>
+
+  <!-- MVP -->
+  <section id="mvp" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">MVP</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <h3 class="font-semibold text-green-400 mb-3">В scope</h3>
+          <ul class="space-y-2 text-slate-300 text-sm">
+            <li>✓ Статическая landing + каталог tools</li>
+            <li>✓ Copy-paste mcp.json snippet</li>
+            <li>✓ Единый env vars reference</li>
+            <li>✓ Агрегированный llms.txt</li>
+            <li>✓ gateway.md spec в HQ</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-red-400 mb-3">Вне scope</h3>
+          <ul class="space-y-2 text-slate-500 text-sm">
+            <li>✕ Hosted tier с SLA</li>
+            <li>✕ Unified auth / single API key</li>
+            <li>✕ Rate limiting gateway</li>
+            <li>✕ tbird LIVE (зависимость)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="px-6 py-20">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-2xl font-bold mb-4">Интересно?</h2>
+      <p class="text-slate-400 mb-6">Продукт — гипотеза. MVP: статический каталог + config snippet.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="https://t.me/checkra1ndev" class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">Telegram @checkra1ndev</a>
+        <a href="https://github.com/checkra1neth" class="border border-slate-600 hover:border-cyan-500 px-6 py-3 rounded-lg transition">GitHub</a>
+        <a href="mailto:checkra1neth@gmail.com" class="border border-slate-600 hover:border-cyan-500 px-6 py-3 rounded-lg transition">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">FAQ</h2>
+      <div class="space-y-6">
+        <div>
+          <h3 class="font-semibold mb-2">Это уже работает?</h3>
+          <p class="text-slate-400 text-sm">MCP (xbird, lido-mcp, audit) работают отдельно. Gateway — гипотеза: unified config и каталог. Hosted tier не существует.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">tbird в Gateway?</h3>
+          <p class="text-slate-400 text-sm">tbird в DEV, не LIVE. В MVP — помечен как upcoming. xbird LIVE и доступен сейчас.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Чем отличается от подключения MCP по отдельности?</h3>
+          <p class="text-slate-400 text-sm">Один onboarding, один каталог, llms.txt для self-discovery. Меньше контекста агента на setup.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Pricing?</h3>
+          <p class="text-slate-400 text-sm">x402 pay-per-call на уровне отдельных MCP (xbird). Gateway MVP — бесплатный config + docs.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Legal / ToS?</h3>
+          <p class="text-slate-400 text-sm">Контент фокусируется на agent architecture. RE-платформы — gray area; не bypass guides.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800 px-6 py-8">
+    <div class="max-w-5xl mx-auto text-sm text-slate-500">
+      <span>checkra1n · HQ · Agent Gateway</span>
+    </div>
+  </footer>
+
+</body>
+</html>

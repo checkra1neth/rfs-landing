@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audit Agent — аудит контракта за 10 центов</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+
+  <nav class="border-b border-slate-800 px-6 py-4">
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+      <a href="../index.html" class="text-slate-400 hover:text-amber-400 text-sm transition">← Все идеи</a>
+      <span class="text-xs text-slate-500">HQ × YC RFS · Гипотеза</span>
+    </div>
+  </nav>
+
+  <section id="hero" class="px-6 py-20">
+    <div class="max-w-5xl mx-auto text-center">
+      <div class="inline-block px-3 py-1 rounded-full bg-amber-950 border border-amber-800 text-amber-400 text-xs mb-6">AI-Native Service Companies</div>
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Audit Agent</h1>
+      <p class="text-xl text-slate-400 max-w-2xl mx-auto mb-8">Вставь адрес контракта, заплати 10 центов, получи аудит — без dashboard и sales call.</p>
+      <a href="#mvp" class="inline-block bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">Смотреть MVP</a>
+      <div class="mt-12 max-w-md mx-auto bg-slate-900 border border-slate-700 rounded-lg p-4 text-left font-mono text-sm">
+        <span class="text-slate-500">$</span> audit-agent 0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb
+        <div class="mt-2 text-amber-400">→ x402 payment 0.10 USDT</div>
+        <div class="text-green-400">→ report.md (2 findings, 1 medium)</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="audience" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Для кого</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-amber-400 mb-2">Web3-разработчики</h3>
+          <p class="text-slate-400 text-sm mb-3">Деплоят контракты без бюджета на Certik или Trail of Bits.</p>
+          <p class="text-slate-500 text-xs">Боль: commercial audit = $10K+ и недели ожидания.</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-amber-400 mb-2">Agent operators</h3>
+          <p class="text-slate-400 text-sm mb-3">Нужен audit report как structured output для agent workflow.</p>
+          <p class="text-slate-500 text-xs">Боль: SaaS dashboards не machine-readable.</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-amber-400 mb-2">Мелкие протоколы</h3>
+          <p class="text-slate-400 text-sm mb-3">Indie DeFi без enterprise security budget.</p>
+          <p class="text-slate-500 text-xs">Контекст: instant check перед deploy или interaction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="problem" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Проблема</h2>
+      <p class="text-slate-400 mb-6">Коммерческий аудит заточен под людей: dashboard, sales call, PDF в почте. Агенту нужен Markdown/JSON за минуты.</p>
+      <ul class="space-y-3 text-slate-300">
+        <li class="flex gap-3"><span class="text-red-400">✕</span> Commercial audit: недели, тысячи долларов, human-in-the-loop</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> Slither/Aderyn локально — setup, нет LLM-саммари</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> checkra1n-audit MCP есть, но без pay-per-call и standalone landing</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> Sentinel даёт quick scan, не deep audit report</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="why-now" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Почему сейчас</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="border-l-2 border-amber-500 pl-4">
+          <h3 class="font-semibold mb-1">YC RFS: sell outcome, not software</h3>
+          <p class="text-slate-400 text-sm">AI-Native Service Companies — security-as-a-service для агентов.</p>
+        </div>
+        <div class="border-l-2 border-amber-500 pl-4">
+          <h3 class="font-semibold mb-1">x402 доказан в HQ</h3>
+          <p class="text-slate-400 text-sm">xbird, Sentinel — micropayments без подписок.</p>
+        </div>
+        <div class="border-l-2 border-amber-500 pl-4">
+          <h3 class="font-semibold mb-1">AI снизил cost анализа</h3>
+          <p class="text-slate-400 text-sm">Slither + Aderyn + LLM — 10–100× дешевле commercial audit.</p>
+        </div>
+        <div class="border-l-2 border-amber-500 pl-4">
+          <h3 class="font-semibold mb-1">Agent workflows</h3>
+          <p class="text-slate-400 text-sm">Programmatic audit — requirement, не nice-to-have.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="yc-rfs" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-4">Связь с YC RFS</h2>
+      <p class="text-slate-500 text-sm mb-4">AI-Native Service Companies — Gustaf Alströmer</p>
+      <blockquote class="border-l-4 border-amber-500 pl-4 text-slate-300 italic mb-4">
+        «Don't sell software — sell the service. AI replaces outsourced work. Services market >> software market.»
+      </blockquote>
+      <p class="text-slate-400">Audit Agent продаёт outcome (report), не tool (dashboard). Secondary: SaaS Challengers — checkra1n-audit challenger к commercial audit SaaS.</p>
+    </div>
+  </section>
+
+  <section id="hq" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Связь с HQ</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="bg-slate-900 border border-slate-700 rounded-lg p-4">
+          <span class="text-amber-400 font-semibold">checkra1n-audit</span>
+          <span class="text-xs text-slate-500 ml-2">ACTIVE</span>
+          <p class="text-slate-400 text-sm mt-1">Slither + Aderyn + LLM MCP</p>
+        </div>
+        <a href="https://ai-sentiment-oracle.vercel.app" class="block bg-slate-900 border border-slate-700 rounded-lg p-4 hover:border-amber-700 transition">
+          <span class="text-amber-400 font-semibold">Sentinel</span>
+          <span class="text-xs text-green-400 ml-2">LIVE</span>
+          <p class="text-slate-400 text-sm mt-1">Optional pre-scan: 0.10 USDT/scan</p>
+        </a>
+        <div class="bg-slate-900 border border-slate-700 rounded-lg p-4 md:col-span-2">
+          <span class="text-amber-400 font-semibold">x402</span>
+          <p class="text-slate-400 text-sm mt-1">Pay-per-audit на Base, без subscription</p>
+        </div>
+      </div>
+      <p class="text-amber-600 text-xs mt-4">Гипотеза: x402 checkout на лендинге — Experiment C, не задеплоен.</p>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Как работает</h2>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-amber-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">1</div>
+          <h3 class="font-semibold mb-2">Paste address</h3>
+          <p class="text-slate-400 text-sm">Contract address в CLI или landing input</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-amber-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">2</div>
+          <h3 class="font-semibold mb-2">Pay x402</h3>
+          <p class="text-slate-400 text-sm">~0.10 USDT micropayment на Base</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-amber-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">3</div>
+          <h3 class="font-semibold mb-2">Run analysis</h3>
+          <p class="text-slate-400 text-sm">Slither + Aderyn + LLM за 2–5 мин</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-amber-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">4</div>
+          <h3 class="font-semibold mb-2">Get report</h3>
+          <p class="text-slate-400 text-sm">Markdown с severity-rated findings</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Возможности</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-amber-400 mb-2">No dashboard</h3>
+          <p class="text-slate-400 text-sm">CLI/API only — для агентов и скриптов</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-amber-400 mb-2">x402 micropayment</h3>
+          <p class="text-slate-400 text-sm">Pay per audit, без monthly fee</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-amber-400 mb-2">Slither + Aderyn + LLM</h3>
+          <p class="text-slate-400 text-sm">Static analysis + AI summary</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-amber-400 mb-2">Machine-readable output</h3>
+          <p class="text-slate-400 text-sm">Markdown/JSON для agent pipelines</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-amber-400 mb-2">2–5 min turnaround</h3>
+          <p class="text-slate-400 text-sm">Не недели, не sales call</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="example" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Пример результата</h2>
+      <pre class="bg-slate-900 border border-slate-700 rounded-lg p-4 text-sm text-slate-300 overflow-x-auto"><code># Audit Report — 0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb
+
+## Summary
+2 findings: 1 medium, 1 low. No critical.
+
+## Medium: unchecked external call
+Line 142: call.value(amount) without reentrancy guard.
+
+## Low: floating pragma
+^0.8.0 — pin to specific version for production.
+
+---
+Generated by checkra1n-audit · paid via x402</code></pre>
+    </div>
+  </section>
+
+  <section id="mvp" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">MVP</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <h3 class="font-semibold text-green-400 mb-3">В scope</h3>
+          <ul class="space-y-2 text-slate-300 text-sm">
+            <li>✓ Static landing + contract input mock</li>
+            <li>✓ CLI: audit-agent 0x... → x402 → report</li>
+            <li>✓ checkra1n-audit MCP integration</li>
+            <li>✓ Пример report на landing</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-red-400 mb-3">Вне scope</h3>
+          <ul class="space-y-2 text-slate-500 text-sm">
+            <li>✕ Human review / legal certs</li>
+            <li>✕ Enterprise sales</li>
+            <li>✕ Full web checkout на лендинге (гипотеза)</li>
+            <li>✕ PDF delivery</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" class="px-6 py-20">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-2xl font-bold mb-4">Интересно?</h2>
+      <p class="text-slate-400 mb-6">Гипотеза. checkra1n-audit ACTIVE; x402 checkout — Experiment C.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="https://t.me/checkra1ndev" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">Telegram @checkra1ndev</a>
+        <a href="https://github.com/checkra1neth" class="border border-slate-600 hover:border-amber-500 px-6 py-3 rounded-lg transition">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">FAQ</h2>
+      <div class="space-y-6">
+        <div>
+          <h3 class="font-semibold mb-2">Это замена Certik?</h3>
+          <p class="text-slate-400 text-sm">Нет. Quick automated check для агентов и indie devs. Не human review, не legal compliance.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Сколько стоит?</h3>
+          <p class="text-slate-400 text-sm">Гипотеза: ~0.10 USDT за audit через x402. Sentinel scan отдельно: 0.10 USDT/scan.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Checkout на сайте работает?</h3>
+          <p class="text-slate-400 text-sm">Нет. Experiment C не задеплоен. MVP — CLI wrapper + landing mock.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Чем отличается от Security Agent Suite?</h3>
+          <p class="text-slate-400 text-sm">Audit Agent — single-address audit. Security Suite — pipeline scan → audit → oracle verdict.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">vs commercial audit SaaS?</h3>
+          <p class="text-slate-400 text-sm">Минуты vs недели. Центы vs тысячи. Markdown vs PDF. Agent-native vs dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800 px-6 py-8">
+    <div class="max-w-5xl mx-auto text-sm text-slate-500">
+      <span>checkra1n · HQ · Audit Agent</span>
+    </div>
+  </footer>
+
+</body>
+</html>

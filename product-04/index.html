@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Builder Brain — solo-founder OS для агентов</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+
+  <nav class="border-b border-slate-800 px-6 py-4">
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+      <a href="../index.html" class="text-slate-400 hover:text-emerald-400 text-sm transition">← Все идеи</a>
+      <span class="text-xs text-slate-500">HQ × YC RFS · Гипотеза</span>
+    </div>
+  </nav>
+
+  <section id="hero" class="px-6 py-20">
+    <div class="max-w-5xl mx-auto text-center">
+      <div class="inline-block px-3 py-1 rounded-full bg-emerald-950 border border-emerald-800 text-emerald-400 text-xs mb-6">Company Brain</div>
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Builder Brain</h1>
+      <p class="text-xl text-slate-400 max-w-2xl mx-auto mb-8">Твой рабочий день в Cursor становится постом и GitHub issue — автоматически.</p>
+      <a href="#mvp" class="inline-block bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">Смотреть MVP</a>
+      <div class="mt-12 flex flex-wrap justify-center items-center gap-3 text-sm">
+        <div class="bg-slate-900 border border-slate-700 rounded-lg px-4 py-2">Cursor session</div>
+        <span class="text-emerald-500">→</span>
+        <div class="bg-slate-900 border border-slate-700 rounded-lg px-4 py-2">transcript</div>
+        <span class="text-emerald-500">→</span>
+        <div class="bg-emerald-950 border border-emerald-700 rounded-lg px-4 py-2 text-emerald-400">Telegram draft</div>
+        <span class="text-emerald-500">+</span>
+        <div class="bg-emerald-950 border border-emerald-700 rounded-lg px-4 py-2 text-emerald-400">GitHub issue</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="audience" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Для кого</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-emerald-400 mb-2">Solo founders</h3>
+          <p class="text-slate-400 text-sm mb-3">Один человек = вся компания. Контент и tasks — на тебе.</p>
+          <p class="text-slate-500 text-xs">Боль: день в Cursor, вечером — ручной пост.</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-emerald-400 mb-2">Vibe coders</h3>
+          <p class="text-slate-400 text-sm mb-3">Build in public, ежедневный контент.</p>
+          <p class="text-slate-500 text-xs">Боль: знания в transcripts, не в artifacts.</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-emerald-400 mb-2">Build-in-public авторы</h3>
+          <p class="text-slate-400 text-sm mb-3">Telegram, X, blog — нужен steady output.</p>
+          <p class="text-slate-500 text-xs">Контекст: skills + issues, не enterprise brain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="problem" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Проблема</h2>
+      <p class="text-slate-400 mb-6">Рабочий день в Cursor → знания остаются в agent transcripts. Пост и GitHub issue — ручная работа. Domain knowledge разбросан.</p>
+      <ul class="space-y-3 text-slate-300">
+        <li class="flex gap-3"><span class="text-red-400">✕</span> Transcripts не становятся постами автоматически</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> GitHub issues обновляются отдельно от контента</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> skills, AGENTS.md, content-plan — нет closed loop</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> Search и chatbot-over-docs — не executable skills</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="why-now" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Почему сейчас</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="border-l-2 border-emerald-500 pl-4">
+          <h3 class="font-semibold mb-1">YC Company Brain</h3>
+          <p class="text-slate-400 text-sm">AI blocked by scattered knowledge. Need executable skills file.</p>
+        </div>
+        <div class="border-l-2 border-emerald-500 pl-4">
+          <h3 class="font-semibold mb-1">tg-content-factory exists</h3>
+          <p class="text-slate-400 text-sm">Proto-company-brain: skills, humanizer, issue sync.</p>
+        </div>
+        <div class="border-l-2 border-emerald-500 pl-4">
+          <h3 class="font-semibold mb-1">Content = daily KPI</h3>
+          <p class="text-slate-400 text-sm">@checkra1ndev — Build Log, Tool in Action, Fail Log.</p>
+        </div>
+        <div class="border-l-2 border-emerald-500 pl-4">
+          <h3 class="font-semibold mb-1">Agent transcripts untapped</h3>
+          <p class="text-slate-400 text-sm">Cursor sessions — source для Build Log posts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="yc-rfs" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-4">Связь с YC RFS</h2>
+      <p class="text-slate-500 text-sm mb-4">Company Brain — Tom Blomfield</p>
+      <blockquote class="border-l-4 border-emerald-500 pl-4 text-slate-300 italic mb-4">
+        «AI automation is blocked by scattered domain knowledge. Need a company brain — structured, current, executable skills file for agents. Not search, not chatbot-over-docs.»
+      </blockquote>
+      <p class="text-slate-400">Builder Brain productizes tg-content-factory для solo founders. Secondary: AI OS for Companies — partial closed loop (content + tasks).</p>
+    </div>
+  </section>
+
+  <section id="hq" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Связь с HQ</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="bg-slate-900 border border-slate-700 rounded-lg p-4">
+          <span class="text-emerald-400 font-semibold">tg-content-factory</span>
+          <span class="text-xs text-slate-500 ml-2">ACTIVE</span>
+          <p class="text-slate-400 text-sm mt-1">skills: content-pipeline, daily-loop, manager, metrics</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-700 rounded-lg p-4">
+          <span class="text-emerald-400 font-semibold">AGENTS.md</span>
+          <p class="text-slate-400 text-sm mt-1">Executable rules per repo</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-700 rounded-lg p-4">
+          <span class="text-emerald-400 font-semibold">content-plan</span>
+          <p class="text-slate-400 text-sm mt-1">Structured output calendar</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-700 rounded-lg p-4">
+          <span class="text-emerald-400 font-semibold">GitHub issues</span>
+          <p class="text-slate-400 text-sm mt-1">checkra1neth — manager skill sync</p>
+        </div>
+      </div>
+      <p class="text-slate-500 text-sm mt-4">Нет Slack, Linear, Notion, call recordings. Solo founder OS — не Fortune 500.</p>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Как работает</h2>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-emerald-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">1</div>
+          <h3 class="font-semibold mb-2">Work in Cursor</h3>
+          <p class="text-slate-400 text-sm">Обычный рабочий день, agent transcripts</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-emerald-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">2</div>
+          <h3 class="font-semibold mb-2">End-of-day command</h3>
+          <p class="text-slate-400 text-sm">daily-loop → content-pipeline</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-emerald-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">3</div>
+          <h3 class="font-semibold mb-2">Draft post</h3>
+          <p class="text-slate-400 text-sm">Humanizer + tone → Telegram draft</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-emerald-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">4</div>
+          <h3 class="font-semibold mb-2">Sync issues</h3>
+          <p class="text-slate-400 text-sm">manager skill → GitHub comment</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Возможности</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-emerald-400 mb-2">Skills chain</h3>
+          <p class="text-slate-400 text-sm">daily-loop + content-pipeline + manager</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-emerald-400 mb-2">Humanizer</h3>
+          <p class="text-slate-400 text-sm">Real work → public content, no AI slop</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-emerald-400 mb-2">Issue sync</h3>
+          <p class="text-slate-400 text-sm">GitHub issues из той же сессии</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-emerald-400 mb-2">content-plan</h3>
+          <p class="text-slate-400 text-sm">Calendar integration</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-emerald-400 mb-2">One command</h3>
+          <p class="text-slate-400 text-sm">End-of-day trigger, не 5 manual steps</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="example" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Пример результата</h2>
+      <pre class="bg-slate-900 border border-slate-700 rounded-lg p-4 text-sm text-slate-300 overflow-x-auto"><code># End of day — Builder Brain
+
+Input: 4h Cursor session (xbird MCP setup, 2 bugs fixed)
+
+Output 1 — posts/drafts/2026-06-24-xbird-setup.md:
+  "Сьогодні підключив xbird до Cursor за 20 хв..."
+  (humanized, tone-matched)
+
+Output 2 — GitHub issue #42 comment:
+  "Progress: xbird MCP configured. Blockers: none."
+
+Same source. One command. &lt;30 min.</code></pre>
+    </div>
+  </section>
+
+  <section id="mvp" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">MVP</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <h3 class="font-semibold text-green-400 mb-3">В scope</h3>
+          <ul class="space-y-2 text-slate-300 text-sm">
+            <li>✓ Skills chain documented</li>
+            <li>✓ End-of-day command workflow</li>
+            <li>✓ Demo: transcript → post + issue</li>
+            <li>✓ Landing flow diagram</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-red-400 mb-3">Вне scope</h3>
+          <ul class="space-y-2 text-slate-500 text-sm">
+            <li>✕ Slack, Linear, Notion ingestion</li>
+            <li>✕ Single brain query layer</li>
+            <li>✕ Enterprise / team product</li>
+            <li>✕ extract_day_log.py as shipped product (гипотеза)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" class="px-6 py-20">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-2xl font-bold mb-4">Интересно?</h2>
+      <p class="text-slate-400 mb-6">Прототип на tg-content-factory. Productization — гипотеза.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="https://t.me/checkra1ndev" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">Telegram @checkra1ndev</a>
+        <a href="https://github.com/checkra1neth" class="border border-slate-600 hover:border-emerald-500 px-6 py-3 rounded-lg transition">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">FAQ</h2>
+      <div class="space-y-6">
+        <div>
+          <h3 class="font-semibold mb-2">Это для команд?</h3>
+          <p class="text-slate-400 text-sm">Нет. Solo founder OS. Один человек, content + issues. Не enterprise brain.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Slack / Notion?</h3>
+          <p class="text-slate-400 text-sm">Не в scope. Только Cursor transcripts + GitHub + content-plan.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Уже работает?</h3>
+          <p class="text-slate-400 text-sm">Skills в tg-content-factory ACTIVE. Closed loop end-to-end — гипотеза, Experiment B.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">vs Notion AI / Glean?</h3>
+          <p class="text-slate-400 text-sm">Не search. Executable skills: session → artifacts → publish. Другой класс продукта.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Язык постов?</h3>
+          <p class="text-slate-400 text-sm">@checkra1ndev — украинский. Builder Brain наследует tone-profile из channel-brief.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800 px-6 py-8">
+    <div class="max-w-5xl mx-auto text-sm text-slate-500">
+      <span>checkra1n · HQ · Builder Brain</span>
+    </div>
+  </footer>
+
+</body>
+</html>

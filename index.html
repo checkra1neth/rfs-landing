@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HQ × YC RFS Summer 2026 — Product Hypotheses</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+
+  <header class="px-6 py-16 border-b border-slate-800">
+    <div class="max-w-5xl mx-auto text-center">
+      <p class="text-slate-500 text-sm mb-4">checkra1n · HQ · 2026-06-24</p>
+      <h1 class="text-3xl md:text-5xl font-bold mb-4">HQ × YC RFS Summer 2026</h1>
+      <p class="text-xl text-slate-400 max-w-2xl mx-auto">Пять продуктовых гипотез на базе матчинга HQ-активов с YC Requests for Startups.</p>
+    </div>
+  </header>
+
+  <!-- Why these 5 -->
+  <section class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Почему эти 5</h2>
+      <p class="text-slate-400 mb-8">Отбор по скорингу RFS-матчинга, близости к LIVE-активам HQ, покрытию разных RFS-направлений. Без generic AI consulting и без направлений без реального overlap.</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-4">
+          <h3 class="font-semibold text-cyan-400 text-sm mb-2">Asset fit</h3>
+          <p class="text-slate-400 text-xs">Только verified HQ assets: xbird LIVE, Sentinel LIVE, tg-content-factory ACTIVE</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-4">
+          <h3 class="font-semibold text-cyan-400 text-sm mb-2">RFS coverage</h3>
+          <p class="text-slate-400 text-xs">4 направления из matches: Software for Agents, SaaS Challengers, Company Brain, AI-Native Services</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-4">
+          <h3 class="font-semibold text-cyan-400 text-sm mb-2">No fluff</h3>
+          <p class="text-slate-400 text-xs">Конкретные продукты, не «AI transformation consulting»</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-4">
+          <h3 class="font-semibold text-cyan-400 text-sm mb-2">Honest gaps</h3>
+          <p class="text-slate-400 text-xs">Гипотезы помечены. tbird DEV. x402 checkout не задеплоен.</p>
+        </div>
+      </div>
+      <p class="text-slate-500 text-sm"><strong class="text-slate-400">Исключены:</strong> Agent-Ready Docs Kit (enabler для Gateway), MCP Factory Playbook (контент), Weekly HQ Loop (internal), FarmTown Agent API (ниша).</p>
+    </div>
+  </section>
+
+  <!-- Product grid -->
+  <section class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Продуктовые гипотезы</h2>
+      <div class="space-y-6">
+
+        <!-- Product 01 -->
+        <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 hover:border-cyan-800 transition">
+          <div class="flex flex-wrap gap-2 mb-3">
+            <span class="px-2 py-0.5 rounded text-xs bg-cyan-950 text-cyan-400 border border-cyan-800">Software for Agents</span>
+            <span class="px-2 py-0.5 rounded text-xs bg-amber-950 text-amber-400 border border-amber-800">Гипотеза</span>
+          </div>
+          <h3 class="text-xl font-bold mb-1">Agent Gateway</h3>
+          <p class="text-slate-400 mb-4">Один MCP-конфиг для social, web3 и security — вместо четырёх отдельных репозиториев.</p>
+          <div class="grid md:grid-cols-2 gap-4 text-sm mb-4">
+            <div><span class="text-slate-500">Аудитория:</span> <span class="text-slate-300">Agent builders в Cursor/Claude Code</span></div>
+            <div><span class="text-slate-500">Проблема:</span> <span class="text-slate-300">4+ MCP, разный auth, нет каталога</span></div>
+          </div>
+          <div class="flex flex-wrap gap-4 text-sm">
+            <a href="product-01/index.html" class="text-cyan-400 hover:underline font-medium">Лендинг →</a>
+          </div>
+        </article>
+
+        <!-- Product 02 -->
+        <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 hover:border-amber-800 transition">
+          <div class="flex flex-wrap gap-2 mb-3">
+            <span class="px-2 py-0.5 rounded text-xs bg-amber-950 text-amber-400 border border-amber-800">AI-Native Service Companies</span>
+            <span class="px-2 py-0.5 rounded text-xs bg-amber-950 text-amber-400 border border-amber-800">Гипотеза</span>
+            <span class="px-2 py-0.5 rounded text-xs bg-slate-800 text-slate-400 border border-slate-700">x402 checkout — Experiment C, не задеплоен</span>
+          </div>
+          <h3 class="text-xl font-bold mb-1">Audit Agent</h3>
+          <p class="text-slate-400 mb-4">Вставь адрес контракта, заплати 10 центов, получи аудит — без dashboard и sales call.</p>
+          <div class="grid md:grid-cols-2 gap-4 text-sm mb-4">
+            <div><span class="text-slate-500">Аудитория:</span> <span class="text-slate-300">Web3-разработчики, agent operators</span></div>
+            <div><span class="text-slate-500">Проблема:</span> <span class="text-slate-300">Аудит = SaaS + недели + $10K</span></div>
+          </div>
+          <div class="flex flex-wrap gap-4 text-sm">
+            <a href="product-02/index.html" class="text-amber-400 hover:underline font-medium">Лендинг →</a>
+          </div>
+        </article>
+
+        <!-- Product 03 -->
+        <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 hover:border-blue-800 transition">
+          <div class="flex flex-wrap gap-2 mb-3">
+            <span class="px-2 py-0.5 rounded text-xs bg-blue-950 text-blue-400 border border-blue-800">SaaS Challengers</span>
+            <span class="px-2 py-0.5 rounded text-xs bg-amber-950 text-amber-400 border border-amber-800">Гипотеза</span>
+            <span class="px-2 py-0.5 rounded text-xs bg-slate-800 text-slate-400 border border-slate-700">tbird — DEV, не LIVE</span>
+          </div>
+          <h3 class="text-xl font-bold mb-1">Social Agent Suite</h3>
+          <p class="text-slate-400 mb-4">Twitter и Threads API для агентов — без developer account и без $100/мес.</p>
+          <div class="grid md:grid-cols-2 gap-4 text-sm mb-4">
+            <div><span class="text-slate-500">Аудитория:</span> <span class="text-slate-300">Агенты для постинга в X и Threads</span></div>
+            <div><span class="text-slate-500">Проблема:</span> <span class="text-slate-300">Official API дорого, Threads API нет</span></div>
+          </div>
+          <div class="flex flex-wrap gap-4 text-sm">
+            <a href="product-03/index.html" class="text-blue-400 hover:underline font-medium">Лендинг →</a>
+          </div>
+        </article>
+
+        <!-- Product 04 -->
+        <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 hover:border-emerald-800 transition">
+          <div class="flex flex-wrap gap-2 mb-3">
+            <span class="px-2 py-0.5 rounded text-xs bg-emerald-950 text-emerald-400 border border-emerald-800">Company Brain</span>
+            <span class="px-2 py-0.5 rounded text-xs bg-amber-950 text-amber-400 border border-amber-800">Гипотеза</span>
+          </div>
+          <h3 class="text-xl font-bold mb-1">Builder Brain</h3>
+          <p class="text-slate-400 mb-4">Твой рабочий день в Cursor становится постом и GitHub issue — автоматически.</p>
+          <div class="grid md:grid-cols-2 gap-4 text-sm mb-4">
+            <div><span class="text-slate-500">Аудитория:</span> <span class="text-slate-300">Solo founders, vibe coders, build-in-public</span></div>
+            <div><span class="text-slate-500">Проблема:</span> <span class="text-slate-300">Transcripts → пост вручную, issues отдельно</span></div>
+          </div>
+          <div class="flex flex-wrap gap-4 text-sm">
+            <a href="product-04/index.html" class="text-emerald-400 hover:underline font-medium">Лендинг →</a>
+          </div>
+        </article>
+
+        <!-- Product 05 -->
+        <article class="bg-slate-900 border border-slate-800 rounded-xl p-6 hover:border-red-800 transition">
+          <div class="flex flex-wrap gap-2 mb-3">
+            <span class="px-2 py-0.5 rounded text-xs bg-red-950 text-red-400 border border-red-800">SaaS Challengers</span>
+            <span class="px-2 py-0.5 rounded text-xs bg-red-950 text-red-400 border border-red-800">AI-Native Services</span>
+            <span class="px-2 py-0.5 rounded text-xs bg-amber-950 text-amber-400 border border-amber-800">Гипотеза</span>
+          </div>
+          <h3 class="text-xl font-bold mb-1">Security Agent Suite</h3>
+          <p class="text-slate-400 mb-4">Quick scan → deep audit → on-chain verdict — один agent workflow вместо трёх SaaS.</p>
+          <div class="grid md:grid-cols-2 gap-4 text-sm mb-4">
+            <div><span class="text-slate-500">Аудитория:</span> <span class="text-slate-300">DeFi-агенты, token researchers</span></div>
+            <div><span class="text-slate-500">Проблема:</span> <span class="text-slate-300">Scan и audit — разные SaaS, нет bundle</span></div>
+          </div>
+          <div class="flex flex-wrap gap-4 text-sm">
+            <a href="product-05/index.html" class="text-red-400 hover:underline font-medium">Лендинг →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Score reference -->
+  <section class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">RFS-скоринг (из matches)</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left">
+          <thead>
+            <tr class="border-b border-slate-700 text-slate-400">
+              <th class="py-2 pr-4">Направление</th>
+              <th class="py-2 px-2">Strategic</th>
+              <th class="py-2 px-2">Asset</th>
+              <th class="py-2 px-2">Speed</th>
+              <th class="py-2 px-2">Market</th>
+              <th class="py-2 px-2">Avg</th>
+              <th class="py-2 pl-4">Продукт</th>
+            </tr>
+          </thead>
+          <tbody class="text-slate-300">
+            <tr class="border-b border-slate-800">
+              <td class="py-3 pr-4">Software for Agents</td>
+              <td class="px-2 text-center">5</td><td class="px-2 text-center">5</td><td class="px-2 text-center">4</td><td class="px-2 text-center">5</td>
+              <td class="px-2 text-center text-cyan-400 font-semibold">4.7</td>
+              <td class="py-3 pl-4">Agent Gateway</td>
+            </tr>
+            <tr class="border-b border-slate-800">
+              <td class="py-3 pr-4">SaaS Challengers</td>
+              <td class="px-2 text-center">4</td><td class="px-2 text-center">4</td><td class="px-2 text-center">4</td><td class="px-2 text-center">4</td>
+              <td class="px-2 text-center">3.8</td>
+              <td class="py-3 pl-4">Social Suite, Security Suite</td>
+            </tr>
+            <tr class="border-b border-slate-800">
+              <td class="py-3 pr-4">Company Brain</td>
+              <td class="px-2 text-center">4</td><td class="px-2 text-center">3</td><td class="px-2 text-center">3</td><td class="px-2 text-center">4</td>
+              <td class="px-2 text-center">3.7</td>
+              <td class="py-3 pl-4">Builder Brain</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4">AI-Native Services</td>
+              <td class="px-2 text-center">3</td><td class="px-2 text-center">3</td><td class="px-2 text-center">3</td><td class="px-2 text-center">3</td>
+              <td class="px-2 text-center">3.0</td>
+              <td class="py-3 pl-4">Audit Agent, Security Suite</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-slate-500 text-xs mt-4">AI OS for Companies (avg 3.3) не выделен в отдельный продукт — partial overlap с Builder Brain.</p>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800 px-6 py-8">
+    <div class="max-w-5xl mx-auto text-sm text-slate-500">
+      <span>checkra1n · <a href="https://www.checkra1n.dev" class="hover:text-cyan-400">checkra1n.dev</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

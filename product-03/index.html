@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Agent Suite — X и Threads для агентов</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+
+  <nav class="border-b border-slate-800 px-6 py-4">
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+      <a href="../index.html" class="text-slate-400 hover:text-blue-400 text-sm transition">← Все идеи</a>
+      <span class="text-xs text-slate-500">HQ × YC RFS · Гипотеза</span>
+    </div>
+  </nav>
+
+  <section id="hero" class="px-6 py-20">
+    <div class="max-w-5xl mx-auto text-center">
+      <div class="inline-block px-3 py-1 rounded-full bg-blue-950 border border-blue-800 text-blue-400 text-xs mb-6">SaaS Challengers</div>
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Social Agent Suite</h1>
+      <p class="text-xl text-slate-400 max-w-2xl mx-auto mb-8">Twitter и Threads API для агентов — без developer account и без $100/мес.</p>
+      <a href="#mvp" class="inline-block bg-blue-500 hover:bg-blue-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">Смотреть MVP</a>
+      <div class="mt-12 grid md:grid-cols-2 gap-4 max-w-2xl mx-auto text-left text-sm">
+        <div class="bg-red-950/30 border border-red-900 rounded-lg p-4">
+          <p class="text-red-400 font-semibold mb-2">Official Twitter API</p>
+          <p class="text-slate-400">$100+/мес Basic · approval · human signup</p>
+        </div>
+        <div class="bg-blue-950/30 border border-blue-700 rounded-lg p-4">
+          <p class="text-blue-400 font-semibold mb-2">Social Agent Suite</p>
+          <p class="text-slate-400">bunx @checkra1n/xbird · 60 sec · x402 pay-per-call</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="audience" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Для кого</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-blue-400 mb-2">Agent operators</h3>
+          <p class="text-slate-400 text-sm mb-3">Нужен постинг в X и Threads без developer account.</p>
+          <p class="text-slate-500 text-xs">Боль: official API blocked или дорого.</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-blue-400 mb-2">Content automation</h3>
+          <p class="text-slate-400 text-sm mb-3">Cross-post, research → post workflows.</p>
+          <p class="text-slate-500 text-xs">Боль: Threads API для агентов практически нет.</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h3 class="font-semibold text-blue-400 mb-2">Indie hackers</h3>
+          <p class="text-slate-400 text-sm mb-3">Без бюджета на $100/мес Twitter API.</p>
+          <p class="text-slate-500 text-xs">Контекст: agent-native, не browser automation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="problem" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Проблема</h2>
+      <p class="text-slate-400 mb-6">Official social APIs заточены под enterprise: approval, monthly fee, не agent-native. Threads для агентов — почти нет API.</p>
+      <ul class="space-y-3 text-slate-300">
+        <li class="flex gap-3"><span class="text-red-400">✕</span> Twitter API: $100+/мес Basic, требует approval</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> Threads API: ограничен, не для agent workflows</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> xbird и tbird — отдельные MCP без bundled narrative</li>
+        <li class="flex gap-3"><span class="text-red-400">✕</span> Нет comparison page: official vs suite</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="why-now" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Почему сейчас</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="border-l-2 border-blue-500 pl-4">
+          <h3 class="font-semibold mb-1">YC SaaS Challengers</h3>
+          <p class="text-slate-400 text-sm">AI collapsed software cost 10–100×. Legacy SaaS moats vulnerable.</p>
+        </div>
+        <div class="border-l-2 border-blue-500 pl-4">
+          <h3 class="font-semibold mb-1">xbird LIVE</h3>
+          <p class="text-slate-400 text-sm">Доказанный challenger с x402 на xbird.dev.</p>
+        </div>
+        <div class="border-l-2 border-blue-500 pl-4">
+          <h3 class="font-semibold mb-1">tbird playbook готов</h3>
+          <p class="text-slate-400 text-sm">RE xbird → tbird. Packaging осталось.</p>
+        </div>
+        <div class="border-l-2 border-blue-500 pl-4">
+          <h3 class="font-semibold mb-1">SaaS market cap story</h3>
+          <p class="text-slate-400 text-sm">AI wiped trillions — challenger narrative resonates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="yc-rfs" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-4">Связь с YC RFS</h2>
+      <p class="text-slate-500 text-sm mb-4">SaaS Challengers — Jared Friedman</p>
+      <blockquote class="border-l-4 border-blue-500 pl-4 text-slate-300 italic mb-4">
+        «AI collapsed software cost 10–100×. Legacy SaaS moats are vulnerable. Build AI-native challengers — clone cheaper, bundle point solutions.»
+      </blockquote>
+      <p class="text-slate-400">xbird replaces Twitter API. tbird replaces Threads API. Suite = bundled challenger narrative.</p>
+    </div>
+  </section>
+
+  <section id="hq" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Связь с HQ</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <a href="https://xbird.dev" class="block bg-slate-900 border border-blue-700 rounded-lg p-4 hover:border-blue-500 transition">
+          <span class="text-blue-400 font-semibold">xbird</span>
+          <span class="text-xs text-green-400 ml-2">LIVE</span>
+          <p class="text-slate-400 text-sm mt-1">35 tools, x402, cookie/session auth — no API keys</p>
+        </a>
+        <div class="block bg-slate-900 border border-slate-600 rounded-lg p-4 opacity-80">
+          <span class="text-slate-400 font-semibold">tbird</span>
+          <span class="text-xs text-amber-500 ml-2">DEV</span>
+          <p class="text-slate-500 text-sm mt-1">Threads MCP, 17+ tools, DM via BCNSlide</p>
+        </div>
+      </div>
+      <p class="text-amber-600 text-xs mt-4">Гипотеза: suite pricing и bundled billing не существуют. tbird — DEV, не LIVE.</p>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Как работает</h2>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-blue-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">1</div>
+          <h3 class="font-semibold mb-2">Install MCP</h3>
+          <p class="text-slate-400 text-sm">bunx @checkra1n/xbird — 60 sec</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-blue-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">2</div>
+          <h3 class="font-semibold mb-2">No API keys</h3>
+          <p class="text-slate-400 text-sm">Session auth, не developer account</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-blue-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">3</div>
+          <h3 class="font-semibold mb-2">Agent posts</h3>
+          <p class="text-slate-400 text-sm">Tweet, search, cross-post (tbird when LIVE)</p>
+        </div>
+        <div class="text-center">
+          <div class="w-10 h-10 rounded-full bg-blue-500 text-slate-950 font-bold flex items-center justify-center mx-auto mb-3">4</div>
+          <h3 class="font-semibold mb-2">Pay per call</h3>
+          <p class="text-slate-400 text-sm">x402 — только за использование</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">Возможности</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-blue-400 mb-2">35 X tools</h3>
+          <p class="text-slate-400 text-sm">Post, search, timeline, DMs — xbird LIVE</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-blue-400 mb-2">Threads (upcoming)</h3>
+          <p class="text-slate-400 text-sm">17+ tools, tbird DEV</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-blue-400 mb-2">No developer account</h3>
+          <p class="text-slate-400 text-sm">Без approval flow Twitter</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-blue-400 mb-2">x402 pay-per-call</h3>
+          <p class="text-slate-400 text-sm">Не $100/мес subscription</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-lg p-5">
+          <h3 class="font-semibold text-blue-400 mb-2">Comparison table</h3>
+          <p class="text-slate-400 text-sm">Official pricing vs suite — честные цифры</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="example" class="px-6 py-16">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Пример результата</h2>
+      <pre class="bg-slate-900 border border-slate-700 rounded-lg p-4 text-sm text-slate-300 overflow-x-auto"><code># Side-by-side: 60 seconds
+
+Official Twitter API:
+  → developer.twitter.com signup
+  → wait for approval (days)
+  → $100/mo Basic tier
+  → rate limits, human dashboard
+
+Social Agent Suite (xbird):
+  → bunx @checkra1n/xbird
+  → session auth in Cursor MCP
+  → agent posts tweet in 60 sec
+  → x402: pay only per call</code></pre>
+    </div>
+  </section>
+
+  <section id="mvp" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">MVP</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <h3 class="font-semibold text-green-400 mb-3">В scope</h3>
+          <ul class="space-y-2 text-slate-300 text-sm">
+            <li>✓ Comparison table official vs xbird/tbird</li>
+            <li>✓ Dual MCP config snippet</li>
+            <li>✓ xbird LIVE — реальный asset</li>
+            <li>✓ Side-by-side demo script</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-red-400 mb-3">Вне scope</h3>
+          <ul class="space-y-2 text-slate-500 text-sm">
+            <li>✕ tbird npm / LIVE</li>
+            <li>✕ Suite pricing / bundled billing</li>
+            <li>✕ Unified SLA</li>
+            <li>✕ Enterprise sales motion</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" class="px-6 py-20">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-2xl font-bold mb-4">Попробовать xbird сейчас</h2>
+      <p class="text-slate-400 mb-6">xbird LIVE. Suite packaging — гипотеза.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="https://xbird.dev" class="bg-blue-500 hover:bg-blue-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">xbird.dev</a>
+        <a href="https://t.me/checkra1ndev" class="border border-slate-600 hover:border-blue-500 px-6 py-3 rounded-lg transition">Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="px-6 py-16 bg-slate-900/50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">FAQ</h2>
+      <div class="space-y-6">
+        <div>
+          <h3 class="font-semibold mb-2">tbird работает?</h3>
+          <p class="text-slate-400 text-sm">DEV, не LIVE. В suite — upcoming. xbird работает сейчас.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Legal / ToS?</h3>
+          <p class="text-slate-400 text-sm">Контент про agent architecture. RE — gray area; не bypass guides.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Сколько стоит vs official API?</h3>
+          <p class="text-slate-400 text-sm">Official: $100+/мес. xbird: x402 pay-per-call — платишь за вызовы, не подписку.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Нужен developer account?</h3>
+          <p class="text-slate-400 text-sm">Нет. Session/cookie auth через MCP.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Suite billing?</h3>
+          <p class="text-slate-400 text-sm">Гипотеза. Сейчас — отдельные MCP с x402.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800 px-6 py-8">
+    <div class="max-w-5xl mx-auto text-sm text-slate-500">
+      <span>checkra1n · HQ · Social Agent Suite</span>
+    </div>
+  </footer>
+
+</body>
+</html>
